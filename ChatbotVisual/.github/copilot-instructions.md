@@ -1,0 +1,9 @@
+- [x] Verify that the copilot-instructions.md file in the .github directory is created.
+- [x] Clarify Project Requirements - Custom Power BI visual chatbot with TypeScript, React, Azure OpenAI, and Fabric integration
+- [x] Scaffold the Project - Created directory structure and core configuration files
+- [x] Customize the Project - Created services, components, and visual wrapper
+- [x] Install Required Extensions - Installed npm dependencies
+- [x] Compile the Project - Build the TypeScript/React code successfully
+- [ ] Create and Run Task - Set up build/dev tasks
+- [ ] Launch the Project - Guide user through next steps
+- [ ] Ensure Documentation is Complete - README and instructions updated

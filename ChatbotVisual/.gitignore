@@ -1,0 +1,17 @@
+node_modules/
+# dist/ - allow the built .pbiviz to be committed for distribution
+*.js
+*.jsx
+*.ts.js
+*.jsx.js
+.DS_Store
+.env
+.env.local
+.env.*.local
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.vscode/settings.json
+webpack.statistics.*.html
+.tmp/

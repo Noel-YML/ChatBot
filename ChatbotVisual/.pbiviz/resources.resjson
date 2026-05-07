@@ -1,0 +1,11 @@
+{
+  "resourceId": "ChatbotVisual",
+  "version": "1.0.0.0",
+  "author": {
+    "name": "Noel YML",
+    "url": "https://github.com/Noel-YML"
+  },
+  "supportUrl": "https://github.com/Noel-YML/Power-BI",
+  "displayName": "Fabric Data Chatbot",
+  "description": "An AI-powered chatbot visual for querying Fabric lakehouse data with Azure OpenAI"
+}

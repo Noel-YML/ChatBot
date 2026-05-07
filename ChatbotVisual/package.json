@@ -1,0 +1,26 @@
+{
+  "name": "pbi-chatbot-visual",
+  "version": "1.0.0",
+  "description": "A custom Power BI visual chatbot for querying Fabric lakehouse data with AI",
+  "author": "Your Name",
+  "license": "MIT",
+  "scripts": {
+    "build": "pbiviz package",
+    "package": "pbiviz package",
+    "start": "pbiviz start"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "powerbi-visuals-api": "~5.11.0",
+    "powerbi-visuals-tools": "^7.0.3",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "powerbi-visuals-utils-formattingmodel": "^6.2.2",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  }
+}

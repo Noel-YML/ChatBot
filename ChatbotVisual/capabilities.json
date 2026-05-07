@@ -1,0 +1,61 @@
+{
+  "dataRoles": [
+    {
+      "name": "values",
+      "kind": "GroupingOrMeasure",
+      "displayName": "Data"
+    }
+  ],
+  "dataViewMappings": [
+    {
+      "table": {
+        "rows": {
+          "select": [
+            {
+              "for": {
+                "in": "values"
+              }
+            }
+          ]
+        },
+        "rowCount": {
+          "preferred": {
+            "min": 0
+          }
+        }
+      }
+    }
+  ],
+  "privileges": [
+    {
+      "name": "WebAccess",
+      "essential": true,
+      "parameters": ["https://*.openai.azure.com"]
+    }
+  ],
+  "objects": {
+    "settings": {
+      "displayName": "Chatbot Settings",
+      "properties": {
+        "apiKey": {
+          "displayName": "API Key",
+          "type": {
+            "text": true
+          }
+        },
+        "endpoint": {
+          "displayName": "Endpoint",
+          "type": {
+            "text": true
+          }
+        },
+        "deploymentName": {
+          "displayName": "Deployment Name",
+          "type": {
+            "text": true
+          }
+        }
+      }
+    }
+  }
+}

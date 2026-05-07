@@ -1,0 +1,23 @@
+{
+  "visual": {
+    "name": "ChatbotVisual",
+    "displayName": "Fabric Data Chatbot",
+    "guid": "ChatbotVisualF8A2B3C4D5E6F7A8B9C0D1E2F3A4B5C6",
+    "visualClassName": "ChatbotVisual",
+    "version": "1.0.0.0",
+    "description": "An AI-powered chatbot visual for querying Fabric lakehouse data",
+    "supportUrl": "https://github.com/Noel-YML/Power-BI",
+    "gitHubUrl": ""
+  },
+  "apiVersion": "5.11.0",
+  "author": {
+    "name": "Noel YML",
+    "email": "noel@example.com"
+  },
+  "assets": {
+    "icon": "assets/icon.svg"
+  },
+  "style": "style/visual.less",
+  "capabilities": "capabilities.json",
+  "dependencies": "dependencies.json"
+}

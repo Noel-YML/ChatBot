@@ -20,22 +20,6 @@ Your custom Power BI chatbot visual has been successfully scaffolded and built! 
 
 Create a `.env` file in the project root (copy from `.env.example`):
 
-```bash
-# Azure OpenAI Configuration
-AZURE_OPENAI_API_KEY=1X6dXo7d4u1ECxxam61Y4nO9ih0D52TfzMUnScGlMWWsbcFD8tWjJQQJ99BBACYeBjFXJ3w3AAABACOGosoa
-AZURE_OPENAI_ENDPOINT=https://ai-reservation.openai.azure.com/
-AZURE_OPENAI_DEPLOYMENT_NAME=gpt-4o
-
-# Fabric Lakehouse Configuration
-FABRIC_WORKSPACE_ID=3e7e547f-95e5-462b-85a6-3842980e22b0
-FABRIC_LAKEHOUSE_ID=517ad7ad-ee3b-475d-b2ec-130928f3ee29
-
-# Power BI Configuration (optional)
-POWERBI_CLIENT_ID=your_client_id
-POWERBI_CLIENT_SECRET=your_client_secret
-POWERBI_TENANT_ID=your_tenant_id
-```
-
 ### 2. Get Your Fabric Workspace & Lakehouse IDs
 
 1. Go to [Power BI Online](https://powerbi.microsoft.com)
